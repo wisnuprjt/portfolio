@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { ExternalLink } from "lucide-react";
 import { certifications } from "@/data/achievements";
 import SectionHeading from "@/components/ui/SectionHeading";
 
@@ -56,7 +57,18 @@ export default function Certifications() {
               {items.map((item) => (
                 <li className="certification-item" key={item.title}>
                   <span>{item.title}</span>
-                  <time dateTime={item.year}>{item.year}</time>
+                  <span className="certification-item-meta">
+                    <time dateTime={item.year}>{item.year}</time>
+                    <a
+                      className="certification-link"
+                      href={item.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`View ${item.title} certificate`}
+                    >
+                      <ExternalLink size={16} aria-hidden="true" />
+                    </a>
+                  </span>
                 </li>
               ))}
             </ul>

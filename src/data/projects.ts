@@ -98,7 +98,7 @@ export const projects: Project[] = [
       "/images/projects/ihealth-edu/ihealth (5).svg"
     ],
     links: [
-      { label: "Visit iHealth Edu", url: "https://www.ihealthedu.com/" }
+      { label: "Visit iHealth Edu", url: "https://www.ihealthedu.site/" }
     ]
   },
   {

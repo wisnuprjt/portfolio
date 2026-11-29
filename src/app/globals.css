@@ -1414,15 +1414,36 @@ a:focus-visible {
   object-fit: contain;
 }
 
-.certification-item > span {
+.certification-item > span:first-child {
   min-width: 0;
 }
 
-.certification-item time {
+.certification-item-meta {
+  display: inline-flex;
   flex: 0 0 auto;
+  align-items: center;
+  gap: 8px;
+}
+
+.certification-item time {
   color: var(--text-muted);
   font-size: 12px;
   white-space: nowrap;
+}
+
+.certification-link {
+  display: inline-flex;
+  color: #2563eb;
+  transition: color .2s ease;
+}
+
+.certification-link:hover {
+  color: #1d4ed8;
+}
+
+.certification-link:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
 }
 
 /* =========================================
