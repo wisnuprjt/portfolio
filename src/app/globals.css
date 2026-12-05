@@ -2354,10 +2354,10 @@ a:focus-visible {
 /* Mobile */
 @media (max-width: 680px) {
   .hero-lanyard-stage {
-    width: 120%;
+    width: 100%;
     max-width: none;
     height: 650px;
-    margin-left: -10%;
+    margin-left: 0;
   }
 }
 

@@ -1,7 +1,7 @@
 
 export const profile = {
   name: "Kadek Wisnu Parijata Putra",
-  shortName: "Wisnu",
+  shortName: "Wisnu Parijata",
   location: "Denpasar, Bali",
 
   degree: "Computer Engineering Graduate",
